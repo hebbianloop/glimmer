@@ -39,10 +39,10 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://glimmer.science"
-Repository = "https://github.com/hebbianloop/glimmer"
-Issues = "https://github.com/hebbianloop/glimmer/issues"
-Documentation = "https://github.com/hebbianloop/glimmer/blob/main/README.md"
-Changelog = "https://github.com/hebbianloop/glimmer/blob/main/CHANGELOG.md"
+Repository = "https://github.com/opscientia/glimmer"
+Issues = "https://github.com/opscientia/glimmer/issues"
+Documentation = "https://github.com/opscientia/glimmer/blob/main/README.md"
+Changelog = "https://github.com/opscientia/glimmer/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 imaging = ["nibabel>=5"]

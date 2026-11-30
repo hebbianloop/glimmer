@@ -4,9 +4,9 @@
 >
 > The 2010s gave us reproducible pipelines. Glimmer is the next layer up — a typed-entity graph over those pipelines whose runs are **executable, standard-gated, and self-verifying**, so "this result reproduces" is a claim checked against recorded evidence, not a footnote you trust.
 
-[![Status: v0.7.0](https://img.shields.io/badge/status-v0.7.0-blue.svg)](https://github.com/hebbianloop/glimmer)
+[![Status: v0.7.0](https://img.shields.io/badge/status-v0.7.0-blue.svg)](https://github.com/opscientia/glimmer)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Template](https://img.shields.io/badge/repo-template-purple.svg)](https://github.com/hebbianloop/glimmer/generate)
+[![Template](https://img.shields.io/badge/repo-template-purple.svg)](https://github.com/opscientia/glimmer/generate)
 
 ## What this is
 
